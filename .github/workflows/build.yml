@@ -44,16 +44,16 @@ jobs:
         java: [ '8', '11', '17' ]
         sbt:
           - 1.13.1
-          - 2.0.12
+          - 2.1.0
         include:
           - sbt: 1.13.1
             scala: 2.12.20
-          - sbt: 2.0.12
-            scala: 3.8.4
+          - sbt: 2.1.0
+            scala: 3.9.0
         exclude:
-          - sbt: 2.0.12
+          - sbt: 2.1.0
             java: 8
-          - sbt: 2.0.12
+          - sbt: 2.1.0
             java: 11
     name: Scripted - SBT ${{ matrix.sbt }}, Java ${{ matrix.Java }} (${{ matrix.os }})
     steps:
